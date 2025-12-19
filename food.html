@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Хоол | Coffee Time</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+body {
+  background-color: #f5f0eb;
+  color: #2b1b17;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background-color: #3e2723 !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #f5f0eb !important;
+}
+
+.nav-link.active {
+  color: #e6d3c1 !important;
+}
+
+.food-header {
+  background: linear-gradient(
+    rgba(62,39,35,0.85),
+    rgba(62,39,35,0.6)
+  ), url("../images/food-bg.jpg") center/cover no-repeat;
+  color: #f5f0eb;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.food-header h1 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.food-header p {
+  font-size: 18px;
+  color: #e6d3c1;
+}
+
+.food-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(97,23,23,0.7);
+  transition: 0.4s;
+}
+
+.food-card:hover {
+  transform: translateY(-10px);
+}
+
+.food-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.food-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.food-info h4 {
+  color: #3e2723;
+  margin-bottom: 8px;
+}
+
+.food-info p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.price {
+  display: inline-block;
+  margin-top: 10px;
+  background: #e6d3c1;
+  color: #3e2723;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.price:hover {
+  background: #ff9800;
+  color: #ffffff;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">☕ Coffee Time</a>
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html">Нүүр</a></li>
+      <li class="nav-item"><a class="nav-link" href="menu.html">Меню</a></li>
+      <li class="nav-item"><a class="nav-link active" href="food.html">Хоол</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="food-header">
+  <h1>Хоолны цэс</h1>
+  <p>Шинэхэн - Амттай - Чанартай</p>
+</section>
+
+<div class="container my-5">
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="food-card">
+        <img src="burger.jpg" alt="Бургер">
+        <div class="food-info">
+          <h4>Бургер</h4>
+          <p>Үхрийн мах, бяслаг<br>12,000₮</p>
+          <span class="price"><a href="order-confirm.html" style="text-decoration:none; color:#3e2723;">Захиалах</a></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="food-card">
+        <img src="pizza.jpg" alt="Пицца">
+        <div class="food-info">
+          <h4>Пицца</h4>
+          <p>Бяслаг, салями<br>18,000₮</p>
+          <span class="price"><a href="order-confirm.html" style="text-decoration:none; color:#3e2723;">Захиалах</a></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="food-card">
+        <img src="pasta.jpg" alt="Паста">
+        <div class="food-info">
+          <h4>Паста</h4>
+           <p>Бяслаг, Яншуй<br>28,000₮</p>
+<span class="price"><a href="order-confirm.html" style="text-decoration:none; color:#3e2723;">Захиалах</a></span>
+        </div>
+      </div>
+    </div>

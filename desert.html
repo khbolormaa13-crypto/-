@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Десерт | Coffee Time</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+/* GENERAL */
+body {
+  background-color: #f5f0eb;
+  color: #2b1b17;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #3e2723 !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #f5f0eb !important;
+}
+
+.nav-link.active {
+  color: #e6d3c1 !important;
+}
+
+/* DESSERT HEADER */
+.dessert-header {
+  background: linear-gradient(
+    rgba(62,39,35,0.85),
+    rgba(62,39,35,0.6)
+  ), url("../images/dessert-bg.jpg") center/cover no-repeat;
+  color: #f5f0eb;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.dessert-header h1 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.dessert-header p {
+  font-size: 18px;
+  color: #e6d3c1;
+}
+
+/* DESSERT CARD */
+.dessert-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(97,23,23,0.7);
+  transition: 0.4s;
+}
+
+.dessert-card:hover {
+  transform: translateY(-10px);
+}
+
+/* IMAGE */
+.dessert-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* INFO */
+.dessert-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.dessert-info h4 {
+  color: #3e2723;
+  margin-bottom: 8px;
+}
+
+.dessert-info p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* PRICE BUTTON */
+.price {
+  display: inline-block;
+  margin-top: 10px;
+  background: #e6d3c1;
+  color: #3e2723;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.price:hover {
+  background: #ff9800;
+  color: #ffffff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"> ☕ Coffee Time</a>
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html">Нүүр</a></li>
+      <li class="nav-item"><a class="nav-link" href="menu.html">Меню</a></li>
+      <li class="nav-item"><a class="nav-link active" href="dessert.html">Десерт</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- DESSERT HEADER -->
+<section class="dessert-header">
+  <h1>Десерт</h1>
+  <p>Шинэхэн • Амттай • Чанартай</p>
+</section>
+
+<!-- DESSERT LIST -->
+<div class="container my-5">
+  <div class="row g-4">
+
+    <!-- DESSERT ITEM -->
+    <div class="col-md-4">
+      <div class="dessert-card">
+        <img src="cake.jpg" alt="Бялуу">
+        <div class="dessert-info">
+          <h4>Бялуу</h4>
+          <p>Шоколад / Ваниль<br>15,000₮</p>
+<span class="price"><a href="order-confirm.html" style="text-decoration:none; color:#3e2723;">Захиалах</a></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="dessert-card">
+        <img src="cupcake.jpg" alt="Капкейк">
+        <div class="dessert-info">
+          <h4>Капкейк</h4>
+          <p>Жимсний чимэглэл<br>7,000₮</p>
+<span class="price"><a href="order-confirm.html" style="text-decoration:none; color:#3e2723;">Захиалах</a></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="dessert-card">
+        <img src="ice cream.jpg" alt="Мөсөн крем">
+        <div class="dessert-info">
+          <h4>Зайрмаг</h4>
+          <p>Ваниль, Шоколад<br>9,000₮</p>
+<span class="price"><a href="order-confirm.html" style="text-decoration:none; color:#3e2723;">Захиалах</a></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
